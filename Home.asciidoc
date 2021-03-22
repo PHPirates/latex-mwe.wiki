@@ -1,1 +1,9 @@
 This file references link:other-file#other-anchor[this file].
+
+Other attempts:
+
++++xref:other-file#other-anchor[this file]+++ xref:other-file#other-anchor[does not work for Asciidoctor]
+
++++link:other-file{outfilesuffix}#other-anchor[this file]+++ link:other-file{outfilesuffix}#other-anchor[does not work for GitHub]
+
++++xref:other-directory/other-file.asciidoc#other-anchor[this file]+++ xref:other-directory/other-file.asciidoc#other-anchor[does not work for GitHub]
