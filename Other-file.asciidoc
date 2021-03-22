@@ -1,0 +1,4 @@
+Text.
+
+[#other-anchor]
+= Other anchor.
