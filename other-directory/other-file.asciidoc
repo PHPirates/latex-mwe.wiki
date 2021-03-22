@@ -1,4 +1,4 @@
 Text.
 
 [#other-anchor]
-= Other anchor.
+== Other anchor.
